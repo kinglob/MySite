@@ -32,7 +32,7 @@ function CreatePost(title, desc, img) {
 }
 
 async function QueryProjects() {
-  const init_response = await fetch("/api/blog/v1?isinit=1");
+  const init_response = await fetch("/api/projects/v1?isinit=1");
   const init_responsetext = await init_response.text();
 
   var init_result;
