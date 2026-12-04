@@ -1,24 +1,36 @@
 * {
-  background-color: #262626;
+  background-color: #191919;
+}
+
+h1 {
+  color: #deeeed;
+}
+
+h2 {
+  color: #deeeed;
+}
+
+p {
+  color: #deeeed;
 }
 
 a:link {
-  color: #0bf436;
+  color: #1bfd9c;
   text-decoration: none;
 }
 
 a:visited {
-  color: #0bf436;
+  color: #1bfd9c;
   text-decoration: none;
 }
 
 a:hover {
-  color: #0bf436;
+  color: #1bfd9c;
   text-decoration: none;
 }
 
 a:active {
-  color: #0bf436;
+  color: #1bfd9c;
   text-decoration: none;
 }
 
@@ -36,9 +48,9 @@ a:active {
   top: 0;
   left: 0;
 
-  background-color: black;
+  background-color: #121212;
 
-  border-bottom-color: #0bf436;
+  border-bottom-color: #1bfd9c;
   border-bottom-style: solid;
   border-bottom-width: 1px;
   border-bottom-style: inset;
@@ -47,9 +59,9 @@ a:active {
 .topbar_body img {
   width: 2rem;
   height: 1.5rem;
-  background-color: black;
+  background-color: #121212;
   object-fit: fill;
-  background-color: black;
+  background-color: #121212;
 }
 
 .socials_list {
@@ -57,15 +69,15 @@ a:active {
   flex-direction: row;
   height: 26px;
   margin-top: 8px;
-  background-color: black;
+  background-color: #121212;
 }
 
 .socials_list a {
-  background-color: black;
+  background-color: #121212;
 }
 
 .socials_list ol {
-  background-color: black;
+  background-color: #121212;
   align-items: center;
   align-content: center;
 }
@@ -77,12 +89,12 @@ a:active {
   width: 100%;
   height: 40;
 
-  background-color: black;
+  background-color: #121212;
 
   padding: 0;
   margin: 0;
 
-  border-top-color: #0bf436;
+  border-top-color: #1bfd9c;
   border-top-style: solid;
   border-top-width: 1px;
 }
@@ -99,19 +111,19 @@ a:active {
   align-items: center;
   list-style: none;
 
-  background-color: black;
+  background-color: #121212;
 }
 
 .pages_list a {
-  color: white;
+  color: #deeeed;
   margin: 0;
   padding: 0;
-  background-color: black;
+  background-color: #121212;
 }
 
 .pages_list a:hover {
-  color: black;
-  background-color: #0bf436;
+  color: #121212;
+  background-color: #1bfd9c;
 }
 
 .gitview {
@@ -122,25 +134,25 @@ a:active {
   padding: 0;
   margin: 0;
 
-  background-color: black;
-  color: white;
+  background-color: #121212;
+  color: #deeeed;
 }
 
 .gitview p {
-  background-color: black;
+  background-color: #121212;
   margin: 0;
   margin-left: 8px;
   margin-top: 4px;
   font-size: 14px;
 }
 .gitview img {
-  background-color: black;
+  background-color: #121212;
   height: 32px;
   width: auto;
   display: block;
 }
 .gitview a {
-  background-color: black;
+  background-color: #121212;
 }
 
 .gitview_data {
@@ -150,12 +162,16 @@ a:active {
   padding: 0;
   margin: 0;
 
-  background-color: black;
-  color: #0bf436;
+  background-color: #121212;
+  color: #1bfd9c;
+}
+
+.gitview_data p {
+  color: #1bfd9c;
 }
 
 .main {
-  color: white;
+  color: #deeeed;
   padding-top: 72px;
 }
 
@@ -164,7 +180,7 @@ a:active {
 }
 
 .main_portfolio {
-  color: white;
+  color: #deeeed;
   padding-top: 72px;
 }
 
@@ -173,7 +189,7 @@ a:active {
 }
 
 .portfolio_segment {
-  color: white;
+  color: #deeeed;
   width: 100%;
 
   text-align: center;
@@ -192,10 +208,10 @@ a:active {
   margin-right: 1rem;
   margin-left: 1rem;
 
-  background-color: black;
+  background-color: #121212;
 
   border-style: solid;
-  border-color: white;
+  border-color: #deeeed;
   border-width: 1px;
   border-radius: 10px;
 
@@ -208,14 +224,14 @@ a:active {
   display: inline-flex;
   flex-direction: column;
 
-  box-shadow: 0 1px 2px #0bf436;
+  box-shadow: 0 1px 2px #1bfd9c;
   transition:
     box-shadow 0.3s ease,
     transform 0.3s ease;
 }
 
 .portfolio_card * {
-  background-color: black;
+  background-color: #121212;
 }
 .portfolio_card p {
   font-size: 14px;
@@ -226,12 +242,13 @@ a:active {
 }
 
 .portfolio_card:hover {
-  box-shadow: 0 2px 8px #0bf436;
+  box-shadow: 0 2px 8px #1bfd9c;
   transform: translateY(-4px);
 }
 
 .seperator {
   width: 100%;
+  color: #1bfd9c;
   margin: auto;
   margin-top: 1rem;
   margin-bottom: 1rem;
@@ -242,12 +259,13 @@ a:active {
 }
 
 .contacts p {
-  color: white;
+  color: #cccccc;
   margin-top: -1rem;
 }
 
 .blog_posts {
   margin-top: 64px;
+  color: #deeeed;
 
   align-items: center;
   justify-content: space-between;
@@ -261,6 +279,8 @@ a:active {
   border-style: solid;
   border-width: 1px;
   border-radius: 10px;
+  border-color: #deeeed;
+  color: #deeeed;
 
   box-sizing: border-box;
   width: 50%;
@@ -273,6 +293,7 @@ a:active {
 .blog_post h1 {
   display: flex;
   align-self: left;
+  color: #deeeed;
 
   margin-left: 1rem;
   margin-bottom: 0;
@@ -284,6 +305,7 @@ a:active {
   overflow-wrap: anywhere;
   margin-left: 1rem;
   margin-right: 1rem;
+  color: #deeeed;
 }
 
 .projects {
@@ -301,6 +323,7 @@ a:active {
   border-style: solid;
   border-width: 1px;
   border-radius: 10px;
+  border-color: #deeeed;
 
   box-sizing: border-box;
   width: 50%;
