@@ -1,4 +1,13 @@
+@font-face {
+  font-family: "RobotoMonoNerdFont";
+  src: url("assets/robotomonofont/RobotoMonoNerdFont-Regular.ttf");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 * {
+  font-family: "RobotoMonoNerdFont";
   background-color: #191919;
 }
 
@@ -143,7 +152,7 @@ a:active {
   margin: 0;
   margin-left: 8px;
   margin-top: 4px;
-  font-size: 14px;
+  font-size: 12px;
 }
 .gitview img {
   background-color: #121212;
@@ -176,7 +185,7 @@ a:active {
 }
 
 .main i {
-  font-size: 12px;
+  font-size: 10px;
 }
 
 .main_portfolio {
@@ -234,11 +243,11 @@ a:active {
   background-color: #121212;
 }
 .portfolio_card p {
-  font-size: 14px;
+  font-size: 12px;
   margin-top: auto;
 }
 .portfolio_card i {
-  font-size: 12px;
+  font-size: 10px;
 }
 
 .portfolio_card:hover {
